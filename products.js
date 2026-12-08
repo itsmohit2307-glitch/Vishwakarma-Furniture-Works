@@ -720,7 +720,6 @@ const DESIGNS = [
         "maskW": 1000,
         "maskH": 1000,
         "sticker": "assets/sofas/teak-wood-sofa/sticker-olive.png",
-        "glb": "assets/sofas/teak-wood-sofa/olive-model.glb",
         "gallery": [
           {
             "src": "assets/sofas/teak-wood-sofa/olive-hero.webp",
@@ -767,7 +766,6 @@ const DESIGNS = [
         "maskW": 1000,
         "maskH": 1000,
         "sticker": "assets/sofas/teak-wood-sofa/sticker-herringbone.png",
-        "glb": "assets/sofas/teak-wood-sofa/herringbone-model.glb",
         "gallery": [
           {
             "src": "assets/sofas/teak-wood-sofa/herringbone-hero.webp",
@@ -813,7 +811,6 @@ const DESIGNS = [
         "maskW": 1000,
         "maskH": 1000,
         "sticker": "assets/sofas/teak-wood-sofa/sticker-ikat.png",
-        "glb": "assets/sofas/teak-wood-sofa/ikat-model.glb",
         "gallery": [
           {
             "src": "assets/sofas/teak-wood-sofa/ikat-hero.webp",
@@ -859,7 +856,6 @@ const DESIGNS = [
         "maskW": 1000,
         "maskH": 1000,
         "sticker": "assets/sofas/teak-wood-sofa/sticker-truffle.png",
-        "glb": "assets/sofas/teak-wood-sofa/truffle-model.glb",
         "gallery": [
           {
             "src": "assets/sofas/teak-wood-sofa/truffle-hero.webp",
